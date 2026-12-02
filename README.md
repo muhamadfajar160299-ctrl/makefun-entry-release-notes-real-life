@@ -1,5 +1,7 @@
 # Release Notes From Real Life
 
+make.fun entry for [Release Notes From Real Life](https://make.fun/bounty/u-mgwals-release-notes-from-real-life-d5b2f040).
+
 make.fun entry: one brutally honest changelog line (160 characters at most)
 for an everyday habit / minor life bug.
 
